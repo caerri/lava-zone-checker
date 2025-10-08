@@ -77,3 +77,6 @@ logs/
 
 # Lava zone checker - separate git repository
 /src/app/lava-zone-checker/
+
+# Ignore frontendmasters copy (padre-ginos)
+../frontendmasters/citr-v9-project copy 2/padre-ginos/
