@@ -31,6 +31,13 @@ html, body, #__next {
   background: transparent;
 }
 
+.col:not(.col--narrow) {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 2rem !important;
+  align-items: center;
+}
+
 .col--narrow {
   flex: 0 0 320px;
   max-width: 360px;
@@ -53,6 +60,29 @@ html, body, #__next {
   display: flex;
   flex-direction: column;
   margin: 0 auto;
+}
+
+/* game app container */
+.game-app-container {
+  width: 450px;
+  min-width: 450px;
+  height: 450px;
+  border-radius: 225px;
+  background: #ffff00;
+  border: 25px solid #000000;
+  box-shadow: 
+    12px 12px 24px rgba(0, 0, 0, 0.4),
+    6px 6px 12px rgba(0, 0, 0, 0.3),
+    -2px -2px 8px rgba(0, 0, 0, 0.1),
+    2px -2px 6px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+  padding: 20px;
+  box-sizing: border-box;
 }
 
 .mobile-app-header {
@@ -181,7 +211,17 @@ html, body, #__next {
   font-size: 0.85rem;
 }
 
-/* responsive */
+.leftstack1,
+.leftstack2 {
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.leftstack1 {
+  margin-bottom: 1rem;
+}
+
+
 @media (max-width: 640px) {
   .two-col { flex-direction: column; }
   .col--narrow { max-width: none; }
