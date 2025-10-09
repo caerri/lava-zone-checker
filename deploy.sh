@@ -46,11 +46,4 @@ ssh -i "$PEM_FILE" -o ConnectTimeout=10 -o ServerAliveInterval=60 -o ServerAlive
     cd /home/ubuntu/apps/carrie-nextjs-sandbox
     tar -xzf /tmp/deploy.tar.gz
     rm /tmp/deploy.tar.gz
-
-cd ~/apps/carrie-nextjs-sandbox
-git pull origin main
-npm install --silent
-npm run build
-pm2 restart lava-zone-checker
-echo "✅ Live at http://98.88.64.220:3000"
-ENDSSH
+EOF

@@ -1,6 +1,17 @@
+"use client"
+import LookWhatICanDo from "./carrie-home/page"
+import LavaZoneCheckerPage from "./lava-zone-checker/page";
+import "./globals.css";
+
 export default function Home() {
   return (
-    <div className="w-screen h-screen home-bg" style={{ '--bg-image': 'url("/images/the-office-yeah.gif")' } as React.CSSProperties & { '--bg-image': string }}
-    />
+    <div className="two-col">
+      <div className="col col--narrow">
+        <LookWhatICanDo />
+      </div>
+      <div className="col">
+        <LavaZoneCheckerPage />
+      </div>
+    </div>
   );
 }

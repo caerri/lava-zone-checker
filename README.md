@@ -18,6 +18,6 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 Next.js resources:
 
-- [Next.js Documentation](https://nextjs.org/docs) 
+- [Next.js Documentation](https://nextjs.org/docs)
 - [Learn Next.js](https://nextjs.org/learn)
 - https://www.typescriptlang.org/docs/
