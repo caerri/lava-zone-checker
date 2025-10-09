@@ -10,7 +10,7 @@ export default function Home() {
         <LookWhatICanDo />
       </div>
       <div className="col">
-        <LavaZoneCheckerPage />
+        <LavaZoneCheckerPage embedded={true} />
       </div>
     </div>
   );
